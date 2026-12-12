@@ -1,5 +1,12 @@
+set -x
+DATA_DIR=/home/shared/electricsheep
+[ -d $DATA_DIR ] || mkdir -p $DATA_DIR 
+chmod -R 777 $DATA_DIR 
 xhost +local:docker
 docker run --pull=never --rm \
    -e DISPLAY=$DISPLAY \
    --device=/dev/dri:/dev/dri \
-   -v /tmp/.X11-unix:/tmp/.X11-unix electricsheep:f30 
+   -v /tmp/.X11-unix:/tmp/.X11-unix \
+   -v $DATA_DIR:/root/.electricsheep \
+   electricsheep:f30 \
+   /usr/local/bin/electricsheep

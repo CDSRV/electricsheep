@@ -1,4 +1,8 @@
-docker run --rm -it \
+xhost +local:docker
+docker run --pull=never --rm -it \
+   -e DISPLAY=$DISPLAY \
+   --device=/dev/dri:/dev/dri \
+   -v /tmp/.X11-unix:/tmp/.X11-unix \
    -v "$(pwd):/build" \
    -w /build \
-   fedora:30
+   electricsheep:f30
