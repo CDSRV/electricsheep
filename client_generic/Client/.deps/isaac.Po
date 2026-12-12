@@ -1,0 +1,8 @@
+isaac.o: ../Common/isaac.cpp /usr/include/stdc-predef.h \
+ ../Common/isaacs.h ../Common/isaac.h
+
+/usr/include/stdc-predef.h:
+
+../Common/isaacs.h:
+
+../Common/isaac.h:

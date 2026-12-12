@@ -1,9 +1,9 @@
+make
 gcc
 gcc-c++
 autoconf
 automake
 libtool
-
 gtk2-devel
 mesa-libGL-devel
 compat-lua-devel
@@ -22,3 +22,5 @@ flam3-devel
 GLee-devel
 wxGTK3-devel
 lua-devel
+mesa-dri-drivers
+mesa-libGL

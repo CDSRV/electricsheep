@@ -77,6 +77,8 @@ install-data-local:
 	mkdir -p $(DESTDIR)$(gnome_screensaver_dir)
 	cp -f $(srcdir)/electricsheep-saver-gnome $(DESTDIR)$(gnome_screensaver_dir)/electricsheep-saver && chmod a+rx $(DESTDIR)$(gnome_screensaver_dir)/electricsheep-saver
 
+#/usr/libexec/xscreensaver/
+
 # install-exec stuff goes here
 install-exec-local:
 

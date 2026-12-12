@@ -1,0 +1,3 @@
+mgl.o: ../DisplayOutput/OpenGL/mgl.cpp /usr/include/stdc-predef.h
+
+/usr/include/stdc-predef.h:
