@@ -14,4 +14,4 @@ RUN "./setup"
 WORKDIR /build/client_generic
 RUN "./rpm/build"
 
-#ENTRYPOINT /usr/local/bin/electricsheep
+ENTRYPOINT /usr/local/bin/electricsheep
